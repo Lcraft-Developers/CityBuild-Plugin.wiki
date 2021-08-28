@@ -1,31 +1,31 @@
-cb.commands.tps
-cb.commands.admin
-cb.commands.*
-cb.commands.night.worlds.player
-cb.commands.night.worlds.other
-cb.commands.night.worlds.all
-cb.commands.night.worlds.own
-cb.commands.night.world
-cb.commands.day.worlds.player
-cb.commands.day.worlds.other
-cb.commands.day.worlds.all
-cb.commands.day.worlds.own
-cb.commands.day.world
-cb.*
-cb.admin
-cb.gamemode.other
-cb.gamemode.other.0
-cb.gamemode.other.1
-cb.gamemode.other.2
-cb.gamemode.other.3
-cb.gamemode.other.admin
-cb.gamemode.other.*
-cb.gamemode.self
-cb.gamemode.self.0
-cb.gamemode.self.1
-cb.gamemode.self.2
-cb.gamemode.self.3
-cb.gamemode.self.admin
-cb.gamemode.self.*
-cb.gamemode.*
-cb.gamemode.admin
+* cb.commands.tps
+* cb.commands.admin
+* cb.commands.*
+* cb.commands.night.worlds.player
+* cb.commands.night.worlds.other
+* cb.commands.night.worlds.all
+* cb.commands.night.worlds.own
+* cb.commands.night.world
+* cb.commands.day.worlds.player
+* cb.commands.day.worlds.other
+* cb.commands.day.worlds.all
+* cb.commands.day.worlds.own
+* cb.commands.day.world
+* cb.*
+* cb.admin
+* cb.gamemode.other
+* cb.gamemode.other.0
+* cb.gamemode.other.1
+* cb.gamemode.other.2
+* cb.gamemode.other.3
+* cb.gamemode.other.admin
+* cb.gamemode.other.*
+* cb.gamemode.self
+* cb.gamemode.self.0
+* cb.gamemode.self.1
+* cb.gamemode.self.2
+* cb.gamemode.self.3
+* cb.gamemode.self.admin
+* cb.gamemode.self.*
+* cb.gamemode.*
+* cb.gamemode.admin
